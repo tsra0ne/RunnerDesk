@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Runner Desk sets up and monitors self-hosted GitHub Actions runners on your Mac.">
+  <meta name="theme-color" content="#faf7f1">
+  <title>Runner Desk for macOS</title>
+  <link rel="icon" href="assets/runner-desk.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="release.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="shell navigation" aria-label="Main navigation">
+      <a class="brand" href="./"><img src="assets/runner-desk.png" width="36" height="36" alt=""><span>Runner Desk</span></a>
+      <div class="nav-links">
+        <a href="#install">Install</a>
+        <a href="#features">Features</a>
+        <a href="https://github.com/tsra0ne/RunnerDesk">GitHub<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="platform">macOS 14+ · Apple Silicon and Intel</p>
+        <h1 id="title">Run GitHub Actions on your Mac.</h1>
+        <p class="lede">Set up self-hosted runners, see which ones are busy, and manage them from a native macOS app.</p>
+        <div class="hero-actions">
+          <a class="button primary" id="download" href="https://github.com/tsra0ne/RunnerDesk/releases">View Releases</a>
+          <a class="button secondary" href="#install">Install with Homebrew</a>
+        </div>
+        <p class="release-note" id="release-note" aria-live="polite"></p>
+      </div>
+      <div class="product" aria-hidden="true">
+        <div class="product-window">
+          <div class="window-bar">
+            <span class="window-dots"><i></i><i></i><i></i></span>
+            <span>Runner Desk</span>
+          </div>
+          <div class="product-content">
+            <aside class="product-sidebar">
+              <img src="assets/runner-desk.png" width="43" height="43" alt="">
+              <span class="sidebar-title">Local runners</span>
+              <span class="runner-selected">mac-mini-ci</span>
+              <span>swift-build</span>
+            </aside>
+            <div class="product-detail">
+              <span class="product-name">mac-mini-ci</span>
+              <span class="product-repo">example / runner-test</span>
+              <div class="statuses">
+                <div><small>Local service</small><strong><i class="status active"></i>Running</strong></div>
+                <div><small>GitHub Actions</small><strong><i class="status busy"></i>Busy</strong></div>
+              </div>
+              <span class="product-section">Recent runner logs</span>
+              <span class="log">11:42:08&nbsp; Received a job</span>
+              <span class="log">11:41:54&nbsp; Listening for jobs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Manage your runners</h2>
+      <div class="features">
+        <article>
+          <h3>Register a runner</h3>
+          <p>Connect a GitHub.com repository or organization. Choose your runner’s name, labels, and local folder.</p>
+        </article>
+        <article>
+          <h3>See what’s running</h3>
+          <p>See local service status alongside GitHub’s idle, busy, or offline state, with recent runner logs.</p>
+        </article>
+        <article>
+          <h3>Start at boot</h3>
+          <p>Run during the app session, at sign-in, or before desktop sign-in with administrator approval.</p>
+        </article>
+        <article>
+          <h3>Find existing runners</h3>
+          <p>Search common locations or choose a folder. Add results to the dashboard for monitoring.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section install" id="install" aria-labelledby="install-title">
+      <div>
+        <h2 id="install-title">Install Runner Desk</h2>
+        <p>Homebrew builds Runner Desk and installs GitHub CLI. The source build requires Xcode 16 or later.</p>
+        <p><a href="https://github.com/tsra0ne/RunnerDesk/releases">GitHub Releases</a> provides the source archive and will list the universal app ZIP when a notarized build is available.</p>
+      </div>
+      <div>
+        <div class="command-block">
+          <button id="copy" type="button" hidden>Copy</button>
+          <pre><code id="brew-command">brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
+brew install --formula tsra0ne/runnerdesk/runner-desk
+runner-desk</code></pre>
+        </div>
+        <p class="requirement">Sign in with <code>gh auth login --hostname github.com</code> and use an account with admin access to the repository or organization.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>Runner Desk · MIT license</span>
+    <div><a href="https://github.com/tsra0ne/RunnerDesk#readme">Documentation</a><a href="https://github.com/tsra0ne/RunnerDesk/issues">Issues</a></div>
+  </footer>
+</body>
+</html>

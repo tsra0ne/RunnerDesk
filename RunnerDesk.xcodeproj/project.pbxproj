@@ -1,0 +1,478 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0676D603B7D624A22BF35FA6 /* DeskModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F46E9D514621B8F6F64E1ECF /* DeskModel.swift */; };
+		1B36507F04832FEE3E2AE7FC /* DiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A0406C4C55B88878FBA576 /* DiscoveryView.swift */; };
+		1D91072A6FE1EAFE0DC2A526 /* RunnerFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB33CD58DAE6FDDE4144E757 /* RunnerFiles.swift */; };
+		2807A4D1D9FBC5962C4ED3EF /* RunnerTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD38C558E6396A7621E06E4D /* RunnerTypes.swift */; };
+		4DAFDB251A6334B519058A69 /* RunnerServiceDiscoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27DAC8A0DB18AF4F809A4219 /* RunnerServiceDiscoveryTests.swift */; };
+		816DAE8AA216D51956974EE1 /* RunnerDeskApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E1137481C7B926442206FCB /* RunnerDeskApp.swift */; };
+		874F9DBA62384D28F0D86BFD /* GitHubClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD9B6DB23EFEFE9E829AFD3F /* GitHubClient.swift */; };
+		A8654FE51FFDC3916FE6E44A /* RunnerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF3DEE024E6B17E9DA4F5B8 /* RunnerManager.swift */; };
+		AB9C4C847C3B90D775C72EE3 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D77604FE76567CC7C1346750 /* Dashboard.swift */; };
+		B81A7EED35C15CFADE233CCA /* RunnerTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901ECEFB5537EBBD30C77A5D /* RunnerTheme.swift */; };
+		C0A41CD1B31D118DBEB8F451 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A9720EF96695C28C2A88ADCD /* Assets.xcassets */; };
+		C49D1158F3A950DC92A788BE /* LaunchAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33DFE2BFB9F66832A067BD06 /* LaunchAgent.swift */; };
+		C59A7724450BCE29AC8ACDF5 /* RunnerLifecycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041F53C9BB3B324556D3015A /* RunnerLifecycleTests.swift */; };
+		CAD311FC0F2C5CB9EED196F1 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A32A6DCA16954C43F2E6C294 /* SetupView.swift */; };
+		CFAC64ACE1F854E38F125300 /* CommandLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD8D9FCACAC006F2D191AA10 /* CommandLine.swift */; };
+		DB95A91B44C0C1240BEAC105 /* BootService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA5BA81E362434116FBB4146 /* BootService.swift */; };
+		EA13EACEE1A855BB43669EBA /* RunnerDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A12E95BF33BC89F5918F085A /* RunnerDiscovery.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6E68506FB636B9D401630842 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 01E339ED47AB0CCD7A7D82A8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D3C7806503B7768C5FD7840C;
+			remoteInfo = RunnerDesk;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		041F53C9BB3B324556D3015A /* RunnerLifecycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerLifecycleTests.swift; sourceTree = "<group>"; };
+		15AE440BE3DABBDA238BE222 /* RunnerDeskTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RunnerDeskTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		27DAC8A0DB18AF4F809A4219 /* RunnerServiceDiscoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerServiceDiscoveryTests.swift; sourceTree = "<group>"; };
+		2F59718C315DCE13740B6CEF /* RunnerDesk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RunnerDesk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		33DFE2BFB9F66832A067BD06 /* LaunchAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAgent.swift; sourceTree = "<group>"; };
+		42A0406C4C55B88878FBA576 /* DiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryView.swift; sourceTree = "<group>"; };
+		7E1137481C7B926442206FCB /* RunnerDeskApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerDeskApp.swift; sourceTree = "<group>"; };
+		901ECEFB5537EBBD30C77A5D /* RunnerTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerTheme.swift; sourceTree = "<group>"; };
+		A12E95BF33BC89F5918F085A /* RunnerDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerDiscovery.swift; sourceTree = "<group>"; };
+		A32A6DCA16954C43F2E6C294 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		A9720EF96695C28C2A88ADCD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AD38C558E6396A7621E06E4D /* RunnerTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerTypes.swift; sourceTree = "<group>"; };
+		BA5BA81E362434116FBB4146 /* BootService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BootService.swift; sourceTree = "<group>"; };
+		BD9B6DB23EFEFE9E829AFD3F /* GitHubClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubClient.swift; sourceTree = "<group>"; };
+		CB33CD58DAE6FDDE4144E757 /* RunnerFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerFiles.swift; sourceTree = "<group>"; };
+		CD8D9FCACAC006F2D191AA10 /* CommandLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandLine.swift; sourceTree = "<group>"; };
+		D77604FE76567CC7C1346750 /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		DBF3DEE024E6B17E9DA4F5B8 /* RunnerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerManager.swift; sourceTree = "<group>"; };
+		F46E9D514621B8F6F64E1ECF /* DeskModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		05CEC8BF0469B1AC3070BA6C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2F59718C315DCE13740B6CEF /* RunnerDesk.app */,
+				15AE440BE3DABBDA238BE222 /* RunnerDeskTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6A6AFDB49EA52E50EE347E00 = {
+			isa = PBXGroup;
+			children = (
+				E6480AB05991043FFA273E4A /* RunnerDesk */,
+				7821393B46846D5496AA0ADF /* RunnerDeskTests */,
+				05CEC8BF0469B1AC3070BA6C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7821393B46846D5496AA0ADF /* RunnerDeskTests */ = {
+			isa = PBXGroup;
+			children = (
+				041F53C9BB3B324556D3015A /* RunnerLifecycleTests.swift */,
+				27DAC8A0DB18AF4F809A4219 /* RunnerServiceDiscoveryTests.swift */,
+			);
+			path = RunnerDeskTests;
+			sourceTree = "<group>";
+		};
+		E6480AB05991043FFA273E4A /* RunnerDesk */ = {
+			isa = PBXGroup;
+			children = (
+				A9720EF96695C28C2A88ADCD /* Assets.xcassets */,
+				BA5BA81E362434116FBB4146 /* BootService.swift */,
+				CD8D9FCACAC006F2D191AA10 /* CommandLine.swift */,
+				D77604FE76567CC7C1346750 /* Dashboard.swift */,
+				F46E9D514621B8F6F64E1ECF /* DeskModel.swift */,
+				42A0406C4C55B88878FBA576 /* DiscoveryView.swift */,
+				BD9B6DB23EFEFE9E829AFD3F /* GitHubClient.swift */,
+				33DFE2BFB9F66832A067BD06 /* LaunchAgent.swift */,
+				7E1137481C7B926442206FCB /* RunnerDeskApp.swift */,
+				A12E95BF33BC89F5918F085A /* RunnerDiscovery.swift */,
+				CB33CD58DAE6FDDE4144E757 /* RunnerFiles.swift */,
+				DBF3DEE024E6B17E9DA4F5B8 /* RunnerManager.swift */,
+				901ECEFB5537EBBD30C77A5D /* RunnerTheme.swift */,
+				AD38C558E6396A7621E06E4D /* RunnerTypes.swift */,
+				A32A6DCA16954C43F2E6C294 /* SetupView.swift */,
+			);
+			path = RunnerDesk;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6F6CE6F26DC92AB60C1CB38B /* RunnerDeskTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE2856EAF9133FD5505FDF4B /* Build configuration list for PBXNativeTarget "RunnerDeskTests" */;
+			buildPhases = (
+				39796D61F311AD17BAD0332E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F06B8805B6CBE26531A331DF /* PBXTargetDependency */,
+			);
+			name = RunnerDeskTests;
+			packageProductDependencies = (
+			);
+			productName = RunnerDeskTests;
+			productReference = 15AE440BE3DABBDA238BE222 /* RunnerDeskTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D3C7806503B7768C5FD7840C /* RunnerDesk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9EA2F7907D1715D3F0D4F31C /* Build configuration list for PBXNativeTarget "RunnerDesk" */;
+			buildPhases = (
+				59DFE1B0B79705BA765923D2 /* Sources */,
+				FF685E824FF47E4508915FF4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RunnerDesk;
+			packageProductDependencies = (
+			);
+			productName = RunnerDesk;
+			productReference = 2F59718C315DCE13740B6CEF /* RunnerDesk.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		01E339ED47AB0CCD7A7D82A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					6F6CE6F26DC92AB60C1CB38B = {
+						ProvisioningStyle = Automatic;
+					};
+					D3C7806503B7768C5FD7840C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D41A1AB5B6511F63CC679E57 /* Build configuration list for PBXProject "RunnerDesk" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6A6AFDB49EA52E50EE347E00;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 05CEC8BF0469B1AC3070BA6C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D3C7806503B7768C5FD7840C /* RunnerDesk */,
+				6F6CE6F26DC92AB60C1CB38B /* RunnerDeskTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FF685E824FF47E4508915FF4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0A41CD1B31D118DBEB8F451 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		39796D61F311AD17BAD0332E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C59A7724450BCE29AC8ACDF5 /* RunnerLifecycleTests.swift in Sources */,
+				4DAFDB251A6334B519058A69 /* RunnerServiceDiscoveryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		59DFE1B0B79705BA765923D2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB95A91B44C0C1240BEAC105 /* BootService.swift in Sources */,
+				CFAC64ACE1F854E38F125300 /* CommandLine.swift in Sources */,
+				AB9C4C847C3B90D775C72EE3 /* Dashboard.swift in Sources */,
+				0676D603B7D624A22BF35FA6 /* DeskModel.swift in Sources */,
+				1B36507F04832FEE3E2AE7FC /* DiscoveryView.swift in Sources */,
+				874F9DBA62384D28F0D86BFD /* GitHubClient.swift in Sources */,
+				C49D1158F3A950DC92A788BE /* LaunchAgent.swift in Sources */,
+				816DAE8AA216D51956974EE1 /* RunnerDeskApp.swift in Sources */,
+				EA13EACEE1A855BB43669EBA /* RunnerDiscovery.swift in Sources */,
+				1D91072A6FE1EAFE0DC2A526 /* RunnerFiles.swift in Sources */,
+				A8654FE51FFDC3916FE6E44A /* RunnerManager.swift in Sources */,
+				B81A7EED35C15CFADE233CCA /* RunnerTheme.swift in Sources */,
+				2807A4D1D9FBC5962C4ED3EF /* RunnerTypes.swift in Sources */,
+				CAD311FC0F2C5CB9EED196F1 /* SetupView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F06B8805B6CBE26531A331DF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D3C7806503B7768C5FD7840C /* RunnerDesk */;
+			targetProxy = 6E68506FB636B9D401630842 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7631A844C7C5FD98DFC6203C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.runnerdesk.macos.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RunnerDesk.app/Contents/MacOS/RunnerDesk";
+			};
+			name = Release;
+		};
+		800D7937EAB641F1504C8BAC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_ENABLE_BARE_SLASH_REGEX = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		91AEA61A4E407B398D0551CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Runner Desk";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.runnerdesk.macos;
+				PRODUCT_NAME = RunnerDesk;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B9B74B01A5E45F701FBDCF90 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_ENABLE_BARE_SLASH_REGEX = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BD9E3F7FFD4880927B19D775 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.runnerdesk.macos.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RunnerDesk.app/Contents/MacOS/RunnerDesk";
+			};
+			name = Debug;
+		};
+		C3BB72011C3752A078D7C662 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Runner Desk";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.runnerdesk.macos;
+				PRODUCT_NAME = RunnerDesk;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9EA2F7907D1715D3F0D4F31C /* Build configuration list for PBXNativeTarget "RunnerDesk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91AEA61A4E407B398D0551CF /* Debug */,
+				C3BB72011C3752A078D7C662 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D41A1AB5B6511F63CC679E57 /* Build configuration list for PBXProject "RunnerDesk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				800D7937EAB641F1504C8BAC /* Debug */,
+				B9B74B01A5E45F701FBDCF90 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE2856EAF9133FD5505FDF4B /* Build configuration list for PBXNativeTarget "RunnerDeskTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD9E3F7FFD4880927B19D775 /* Debug */,
+				7631A844C7C5FD98DFC6203C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 01E339ED47AB0CCD7A7D82A8 /* Project object */;
+}

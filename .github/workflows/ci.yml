@@ -1,0 +1,29 @@
+name: macOS CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run the local SwiftUI and runner tests
+        run: |
+          xcodebuild -project RunnerDesk.xcodeproj -scheme RunnerDesk \
+            -destination 'platform=macOS,arch=arm64' -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            -parallel-testing-enabled NO test
+      - name: Build the universal Release app
+        run: |
+          xcodebuild -project RunnerDesk.xcodeproj -scheme RunnerDesk -configuration Release \
+            -destination 'generic/platform=macOS' -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            ARCHS='arm64 x86_64' ONLY_ACTIVE_ARCH=NO build
+          lipo -verify_arch arm64 x86_64 "$RUNNER_TEMP/DerivedData/Build/Products/Release/RunnerDesk.app/Contents/MacOS/RunnerDesk"

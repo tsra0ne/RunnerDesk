@@ -1,0 +1,12 @@
+.DS_Store
+DerivedData/
+xcuserdata/
+*.xcresult
+dist/
+*.p12
+*.pfx
+*.p8
+*.keychain
+*.keychain-db
+.env
+.env.*
