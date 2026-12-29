@@ -55,17 +55,33 @@ security import "$work/developer-id.p12" -k "$keychain" -P "$MACOS_CERTIFICATE_P
 rm -f "$work/developer-id.p12"
 security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$keychain_password" "$keychain" >/dev/null
 
+# codesign uses the user search list for Security framework lookups on CI.
+# Deleting the temporary keychain removes it from the search list at exit.
+user_keychains="$(security list-keychains -d user)"
+search_list=("$keychain")
+while IFS= read -r entry; do
+  if [[ "$entry" =~ \"(.*)\" ]]; then
+    existing_keychain="${BASH_REMATCH[1]}"
+    if [[ "$existing_keychain" != "$keychain" ]]; then
+      search_list+=("$existing_keychain")
+    fi
+  fi
+done <<< "$user_keychains"
+security list-keychains -d user -s "${search_list[@]}"
+
 identity="$(security find-identity -v -p codesigning "$keychain" |
   awk -v team="($APPLE_TEAM_ID)" '/Developer ID Application:/ && index($0, team) { print $2 }')"
 if [[ ! "$identity" =~ ^[[:xdigit:]]{40}$ ]]; then
   printf 'Expected one valid Developer ID Application identity for the configured Apple Developer team.\n' >&2
   exit 1
 fi
+printf 'Signing the macOS app with Developer ID.\n'
 codesign --force --keychain "$keychain" --sign "$identity" --options runtime --timestamp "$app"
 codesign --verify --strict --deep "$app"
 
 archive=RunnerDesk-macos-universal.zip
 ditto -c -k --keepParent "$app" "$work/$archive"
+printf 'Submitting the signed app to Apple for notarization.\n'
 xcrun notarytool submit "$work/$archive" --apple-id "$APPLE_ID" --team-id "$APPLE_TEAM_ID" \
   --password "$APPLE_APP_SPECIFIC_PASSWORD" --wait --timeout 40m --output-format json > "$work/notarization.json"
 if [[ "$(plutil -extract status raw -o - "$work/notarization.json")" != "Accepted" ]]; then
