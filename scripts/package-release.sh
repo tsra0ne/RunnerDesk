@@ -4,7 +4,7 @@ umask 077
 
 tag="${1:-}"
 if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-  printf 'Usage: %s vMAJOR.MINOR.PATCH\n' "$0" >&2
+  printf 'Usage: %s vMAJOR.MINOR.PATCH [source-directory]\n' "$0" >&2
   exit 2
 fi
 for name in MACOS_CERTIFICATE_P12_BASE64 MACOS_CERTIFICATE_PASSWORD APPLE_ID APPLE_TEAM_ID APPLE_APP_SPECIFIC_PASSWORD; do
@@ -19,6 +19,7 @@ if [[ ! "$APPLE_TEAM_ID" =~ ^[A-Z0-9]{10}$ ]]; then
 fi
 
 repo="$(cd "$(dirname "$0")/.." && pwd)"
+source_dir="${2:-$repo}"
 work="$(mktemp -d "${RUNNER_TEMP:-/tmp}/runner-desk-release.XXXXXXXX")"
 keychain="$work/signing.keychain-db"
 cleanup() {
@@ -27,7 +28,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-xcodebuild -project "$repo/RunnerDesk.xcodeproj" -scheme RunnerDesk -configuration Release \
+xcodebuild -project "$source_dir/RunnerDesk.xcodeproj" -scheme RunnerDesk -configuration Release \
   -destination 'generic/platform=macOS' -derivedDataPath "$work/DerivedData" \
   ARCHS='arm64 x86_64' ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO build
 
@@ -37,7 +38,11 @@ if [[ "$built_version" != "${tag#v}" ]]; then
   printf 'Xcode version %s does not match tag %s.\n' "$built_version" "$tag" >&2
   exit 1
 fi
-lipo -verify_arch arm64 x86_64 "$app/Contents/MacOS/RunnerDesk"
+architectures=" $(lipo -archs "$app/Contents/MacOS/RunnerDesk") "
+if [[ "$architectures" != *" arm64 "* || "$architectures" != *" x86_64 "* ]]; then
+  printf 'Expected arm64 and x86_64 in the release build. Found:%s\n' "$architectures" >&2
+  exit 1
+fi
 
 keychain_password="$(openssl rand -hex 24)"
 security create-keychain -p "$keychain_password" "$keychain"
