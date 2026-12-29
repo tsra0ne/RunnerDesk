@@ -2,14 +2,24 @@ name: Homebrew install check
 
 on:
   workflow_call:
+    inputs:
+      cask:
+        description: Install the notarized cask instead of building the source formula
+        type: boolean
+        default: false
   workflow_dispatch:
+    inputs:
+      cask:
+        description: Install the notarized cask instead of building the source formula
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 jobs:
   formula:
-    if: github.repository == 'tsra0ne/RunnerDesk'
+    if: github.repository == 'tsra0ne/RunnerDesk' && inputs.cask == false
     runs-on: macos-15
     timeout-minutes: 25
     env:
@@ -20,3 +30,31 @@ jobs:
           brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
           brew install --formula tsra0ne/runnerdesk/runner-desk
           brew test tsra0ne/runnerdesk/runner-desk
+
+  cask:
+    if: github.repository == 'tsra0ne/RunnerDesk' && inputs.cask
+    runs-on: macos-15
+    timeout-minutes: 15
+    env:
+      DEVELOPER_DIR: /Library/Developer/CommandLineTools
+      HOMEBREW_NO_AUTO_UPDATE: 1
+    steps:
+      - name: Verify the cask with Command Line Tools only
+        run: |
+          test -x "$DEVELOPER_DIR/usr/bin/clang"
+          if /usr/bin/xcodebuild -version >/dev/null 2>&1; then
+            echo "This check must run without Xcode selected."
+            exit 1
+          fi
+          brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
+          cask=tsra0ne/runnerdesk/runner-desk
+          appdir="$RUNNER_TEMP/RunnerDeskApplications"
+          brew install --cask --appdir="$appdir" "$cask"
+
+          app="$appdir/Runner Desk.app"
+          test -x "$app/Contents/MacOS/RunnerDesk"
+          expected="$(brew info --cask --json=v2 "$cask" | jq -er '.casks[0].version')"
+          actual="$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$app/Contents/Info.plist")"
+          test "$actual" = "$expected"
+          /usr/bin/codesign --verify --strict --deep "$app"
+          /usr/sbin/spctl --assess --type execute --verbose "$app"

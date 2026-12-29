@@ -121,6 +121,8 @@ jobs:
         run: scripts/publish-release.sh "$RELEASE_TAG" "$HAS_SIGNED_APP"
 
   homebrew:
-    needs: publish
+    needs: [publish, notarize]
     if: always() && needs.publish.result == 'success'
     uses: ./.github/workflows/homebrew.yml
+    with:
+      cask: ${{ needs.notarize.result == 'success' }}
