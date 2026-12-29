@@ -3,9 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Runner Desk sets up and monitors self-hosted GitHub Actions runners on your Mac.">
+  <meta name="description" content="Set up, manage, and monitor self-hosted GitHub Actions runners on macOS with Runner Desk. Install this open-source app with Homebrew.">
+  <meta name="robots" content="max-image-preview:large">
   <meta name="theme-color" content="#faf7f1">
-  <title>Runner Desk for macOS</title>
+  <title>Runner Desk | Self-Hosted GitHub Actions Runners for macOS</title>
+  <link rel="canonical" href="https://tsra0ne.github.io/RunnerDesk/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Runner Desk">
+  <meta property="og:title" content="Runner Desk | Self-Hosted GitHub Actions Runners for macOS">
+  <meta property="og:description" content="An open-source macOS app for setting up, managing, and monitoring local GitHub Actions runners.">
+  <meta property="og:url" content="https://tsra0ne.github.io/RunnerDesk/">
+  <meta property="og:image" content="https://tsra0ne.github.io/RunnerDesk/assets/runner-desk.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="320">
+  <meta property="og:image:height" content="320">
+  <meta property="og:image:alt" content="Runner Desk’s ivory terminal icon on a terracotta tile">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Runner Desk | Self-Hosted GitHub Actions Runners for macOS">
+  <meta name="twitter:description" content="Set up and monitor self-hosted GitHub Actions runners on your Mac.">
+  <meta name="twitter:image" content="https://tsra0ne.github.io/RunnerDesk/assets/runner-desk.png">
+  <meta name="twitter:image:alt" content="Runner Desk’s ivory terminal icon on a terracotta tile">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Runner Desk | Self-Hosted GitHub Actions Runners for macOS",
+      "url": "https://tsra0ne.github.io/RunnerDesk/",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@type": "SoftwareSourceCode",
+        "name": "Runner Desk",
+        "description": "An open-source SwiftUI app for managing and monitoring self-hosted GitHub Actions runners on macOS.",
+        "codeRepository": "https://github.com/tsra0ne/RunnerDesk",
+        "programmingLanguage": "Swift",
+        "runtimePlatform": "macOS 14 and later",
+        "license": "https://github.com/tsra0ne/RunnerDesk/blob/main/LICENSE"
+      }
+    }
+  </script>
   <link rel="icon" href="assets/runner-desk.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script src="release.js" defer></script>
@@ -26,7 +63,7 @@
     <section class="hero" aria-labelledby="title">
       <div class="hero-copy">
         <p class="platform">macOS 14+ · Apple Silicon and Intel</p>
-        <h1 id="title">Run GitHub Actions on your Mac.</h1>
+        <h1 id="title">Self-host GitHub Actions on your Mac.</h1>
         <p class="lede">Set up self-hosted runners, see which ones are busy, and manage them from a native macOS app.</p>
         <div class="hero-actions">
           <a class="button primary" id="download" href="https://github.com/tsra0ne/RunnerDesk/releases">View Releases</a>
@@ -89,7 +126,7 @@
       <div>
         <h2 id="install-title">Install Runner Desk</h2>
         <p>Homebrew builds Runner Desk and installs GitHub CLI. The source build requires Xcode 16 or later.</p>
-        <p><a href="https://github.com/tsra0ne/RunnerDesk/releases">GitHub Releases</a> provides the source archive and will list the universal app ZIP when a notarized build is available.</p>
+        <p><a href="https://github.com/tsra0ne/RunnerDesk/releases/latest/download/RunnerDesk-source.tar.gz">Download the source archive</a> from GitHub Releases. The notarized universal app ZIP will also be listed there when available.</p>
       </div>
       <div>
         <div class="command-block">
