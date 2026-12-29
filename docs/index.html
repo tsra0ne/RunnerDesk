@@ -125,15 +125,14 @@
     <section class="section install" id="install" aria-labelledby="install-title">
       <div>
         <h2 id="install-title">Install Runner Desk</h2>
-        <p>Homebrew builds Runner Desk and installs GitHub CLI. The source build requires Xcode 16 or later.</p>
-        <p><a href="https://github.com/tsra0ne/RunnerDesk/releases/latest/download/RunnerDesk-source.tar.gz">Download the source archive</a> from GitHub Releases. The notarized universal app ZIP will also be listed there when available.</p>
+        <p>The Homebrew cask installs the notarized app and GitHub CLI using Apple’s Command Line Tools.</p>
+        <p>For a manual install, <a href="https://github.com/tsra0ne/RunnerDesk/releases/latest/download/RunnerDesk-macos-universal.zip">download the universal macOS ZIP</a> and move the app to Applications. If you prefer to build with Xcode, <a href="https://github.com/tsra0ne/RunnerDesk/releases/latest/download/RunnerDesk-source.tar.gz">download the source archive</a>.</p>
       </div>
       <div>
         <div class="command-block">
           <button id="copy" type="button" hidden>Copy</button>
           <pre><code id="brew-command">brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
-brew install --formula tsra0ne/runnerdesk/runner-desk
-runner-desk</code></pre>
+brew install --cask tsra0ne/runnerdesk/runner-desk</code></pre>
         </div>
         <p class="requirement">Sign in with <code>gh auth login --hostname github.com</code> and use an account with admin access to the repository or organization.</p>
       </div>

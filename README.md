@@ -15,19 +15,28 @@ Runner Desk is a SwiftUI app for setting up and monitoring self-hosted GitHub Ac
 
 ## Install with Homebrew
 
+The cask installs the notarized universal app and GitHub CLI using Homebrew with Apple’s Command Line Tools.
+
+```sh
+brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
+brew install --cask tsra0ne/runnerdesk/runner-desk
+```
+
+Open **Runner Desk** from Applications. To update, run `brew update` and `brew upgrade --cask runner-desk`.
+
+You can also download the [notarized universal app ZIP](https://github.com/tsra0ne/RunnerDesk/releases/latest/download/RunnerDesk-macos-universal.zip), unzip it, and move **RunnerDesk.app** to Applications. Install GitHub CLI separately if you use the ZIP.
+
+### Build with the Homebrew formula
+
+The source formula builds the universal app using Xcode 16 or later and installs GitHub CLI.
+
 ```sh
 brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
 brew install --formula tsra0ne/runnerdesk/runner-desk
 runner-desk
 ```
 
-The formula builds the universal app on your Mac and installs GitHub CLI. To update, run `brew update` and `brew upgrade --formula runner-desk`.
-
-[GitHub Releases](https://github.com/tsra0ne/RunnerDesk/releases/latest) also provides a versioned source archive. When a notarized universal app ZIP is available, Releases and the [download site](https://tsra0ne.github.io/RunnerDesk/) link to it directly. Unzip it and move Runner Desk into Applications, or install it through the cask.
-
-```sh
-brew install --cask tsra0ne/runnerdesk/runner-desk
-```
+To update the formula, run `brew update` and `brew upgrade --formula runner-desk`. You can also download the [versioned source archive](https://github.com/tsra0ne/RunnerDesk/releases/latest/download/RunnerDesk-source.tar.gz).
 
 ## Build from source and sign in
 
