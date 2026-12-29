@@ -1,6 +1,6 @@
 # Runner Desk
 
-<img src="docs/assets/runner-desk.png" width="92" height="92" alt="Runner Desk icon">
+<img src="https://tsra0ne.github.io/RunnerDesk/assets/runner-desk.png" width="92" height="92" alt="Runner Desk icon">
 
 Runner Desk is a SwiftUI app for setting up and monitoring self-hosted GitHub Actions runners on a Mac. It supports repository and organization runners on GitHub.com, with separate status for the local service and GitHub’s job queue.
 
