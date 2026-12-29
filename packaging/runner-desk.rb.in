@@ -8,7 +8,7 @@ cask "runner-desk" do
   homepage "https://tsra0ne.github.io/RunnerDesk/"
 
   depends_on formula: "gh"
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "RunnerDesk.app", target: "Runner Desk.app"
 end

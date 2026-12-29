@@ -113,3 +113,16 @@ jobs:
           path: dist
       - name: Publish verified release assets and Homebrew definitions
         run: scripts/publish-release.sh "$RELEASE_TAG" "$HAS_SIGNED_APP"
+
+  homebrew:
+    needs: publish
+    runs-on: macos-15
+    timeout-minutes: 25
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+    steps:
+      - name: Install and test the published formula
+        run: |
+          brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
+          brew install --formula tsra0ne/runnerdesk/runner-desk
+          brew test tsra0ne/runnerdesk/runner-desk
