@@ -122,13 +122,5 @@ jobs:
 
   homebrew:
     needs: publish
-    runs-on: macos-15
-    timeout-minutes: 25
-    env:
-      HOMEBREW_NO_AUTO_UPDATE: 1
-    steps:
-      - name: Install and test the published formula
-        run: |
-          brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
-          brew install --formula tsra0ne/runnerdesk/runner-desk
-          brew test tsra0ne/runnerdesk/runner-desk
+    if: always() && needs.publish.result == 'success'
+    uses: ./.github/workflows/homebrew.yml

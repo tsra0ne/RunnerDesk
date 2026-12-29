@@ -1,0 +1,22 @@
+name: Homebrew install check
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  formula:
+    if: github.repository == 'tsra0ne/RunnerDesk'
+    runs-on: macos-15
+    timeout-minutes: 25
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+    steps:
+      - name: Install and test the published formula
+        run: |
+          brew tap tsra0ne/runnerdesk https://github.com/tsra0ne/RunnerDesk.git
+          brew install --formula tsra0ne/runnerdesk/runner-desk
+          brew test tsra0ne/runnerdesk/runner-desk
